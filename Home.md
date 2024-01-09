@@ -1,1 +1,1 @@
-Welcome to the Study wiki!
+공부한 내용을 정리한 위키입니다.
